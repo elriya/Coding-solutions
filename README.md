@@ -44,6 +44,7 @@
 | [1345-jump-game-iv](https://github.com/elriya/Coding-solutions/tree/master/1345-jump-game-iv) |
 | [1352-product-of-the-last-k-numbers](https://github.com/elriya/Coding-solutions/tree/master/1352-product-of-the-last-k-numbers) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/elriya/Coding-solutions/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
+| [1357-apply-discount-every-n-orders](https://github.com/elriya/Coding-solutions/tree/master/1357-apply-discount-every-n-orders) |
 | [1386-cinema-seat-allocation](https://github.com/elriya/Coding-solutions/tree/master/1386-cinema-seat-allocation) |
 | [1391-check-if-there-is-a-valid-path-in-a-grid](https://github.com/elriya/Coding-solutions/tree/master/1391-check-if-there-is-a-valid-path-in-a-grid) |
 | [1406-stone-game-iii](https://github.com/elriya/Coding-solutions/tree/master/1406-stone-game-iii) |
@@ -205,6 +206,7 @@
 | [1189-maximum-number-of-balloons](https://github.com/elriya/Coding-solutions/tree/master/1189-maximum-number-of-balloons) |
 | [1331-rank-transform-of-an-array](https://github.com/elriya/Coding-solutions/tree/master/1331-rank-transform-of-an-array) |
 | [1345-jump-game-iv](https://github.com/elriya/Coding-solutions/tree/master/1345-jump-game-iv) |
+| [1357-apply-discount-every-n-orders](https://github.com/elriya/Coding-solutions/tree/master/1357-apply-discount-every-n-orders) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/elriya/Coding-solutions/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1386-cinema-seat-allocation](https://github.com/elriya/Coding-solutions/tree/master/1386-cinema-seat-allocation) |
 | [1461-check-if-a-string-contains-all-binary-codes-of-size-k](https://github.com/elriya/Coding-solutions/tree/master/1461-check-if-a-string-contains-all-binary-codes-of-size-k) |
@@ -1061,6 +1063,7 @@
 |  |
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/elriya/Coding-solutions/tree/master/1352-product-of-the-last-k-numbers) |
+| [1357-apply-discount-every-n-orders](https://github.com/elriya/Coding-solutions/tree/master/1357-apply-discount-every-n-orders) |
 | [1622-fancy-sequence](https://github.com/elriya/Coding-solutions/tree/master/1622-fancy-sequence) |
 | [2069-walking-robot-simulation-ii](https://github.com/elriya/Coding-solutions/tree/master/2069-walking-robot-simulation-ii) |
 ## String Matching
